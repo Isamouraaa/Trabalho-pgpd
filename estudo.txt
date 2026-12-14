@@ -1,0 +1,2 @@
+Estudo sobre uso de afinidade no windows:
+https://learn.microsoft.com/pt-br/windows/win32/procthread/cpu-sets
