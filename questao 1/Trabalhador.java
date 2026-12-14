@@ -117,7 +117,7 @@ public class Trabalhador {
         List<long[]> partes = dividir(ini, fim, unidades);
         List<Future<BigInteger>> futuros = new ArrayList<>(partes.size());
 
-        for (int idx = 0; idx < partes.size(); idx++) {
+        /*for (int idx = 0; idx < partes.size(); idx++) {
             final long[] parte = partes.get(idx);
             final int indice = idx;
             futuros.add(pool.submit(() -> {
@@ -128,7 +128,7 @@ public class Trabalhador {
                 }
                 return somaQuadrados(parte[0], parte[1]);
             }));
-        }
+        }*/
 
         BigInteger total = BigInteger.ZERO;
         for (Future<BigInteger> f : futuros) {
