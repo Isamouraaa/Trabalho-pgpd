@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.exemplo.grpc";
+
+service SaudacaoService {
+  rpc DizerOla (OlaRequest) returns (OlaResponse);
+}
+
+message OlaRequest {
+  string nome = 1;
+}
+
+message OlaResponse {
+  string mensagem = 1;
+}
+
